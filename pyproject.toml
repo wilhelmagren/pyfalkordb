@@ -13,7 +13,7 @@ authors = [
 
 [dependency-groups]
 dev = [
-    "ruff>=0.11.9",
+    "ruff>=0.15.10",
 ]
 test = [
     "pytest>=8.3.5",
