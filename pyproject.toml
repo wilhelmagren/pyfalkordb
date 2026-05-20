@@ -5,7 +5,7 @@ description = "Python client for interacting with a FalkorDB graph database."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "redis>=6.1.0",
+    "redis>=7.4.0",
 ]
 authors = [
     { name = "Wilhelm Ågren", email = "wilhelmagren98@gmail.com" },
